@@ -13,14 +13,14 @@ ENV/
 
 .ipynb_checkpoints/
 
-data/raw/
-data/processed/
+# data/raw/
+# data/processed/
 
-*.h5
-*.hdf5
-*.parquet
-*.pkl
-*.pickle
+# *.h5
+# *.hdf5
+# *.parquet
+# *.pkl
+# *.pickle
 
 checkpoints/
 *.pth
