@@ -13,8 +13,10 @@ ENV/
 
 .ipynb_checkpoints/
 
-# data/raw/
-# data/processed/
+data/images
+data/dataset.csv
+
+notebooks/01_Dataset_Preparation.ipynb
 
 # *.h5
 # *.hdf5

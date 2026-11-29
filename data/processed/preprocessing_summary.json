@@ -1,0 +1,19 @@
+{
+    "random_seed": 42,
+    "split_ratio": {
+        "train": 0.6999248873309964,
+        "validation": 0.1499749624436655,
+        "test": 0.150100150225338
+    },
+    "num_samples": {
+        "train": 5591,
+        "validation": 1198,
+        "test": 1199,
+        "total": 7988
+    },
+    "vocab_size": 5995,
+    "max_caption_length": 81,
+    "image_size_resnet": 224,
+    "caption_source": "description",
+    "clean_caption_column": "caption"
+}
