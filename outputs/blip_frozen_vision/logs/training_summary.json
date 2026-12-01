@@ -1,0 +1,7 @@
+{
+    "best_validation_loss": 3.1445190250525292,
+    "completed_epochs": 3,
+    "total_training_time_seconds": 4690.977529764175,
+    "total_training_time_minutes": 78.18295882940292,
+    "early_stopping_patience": 2
+}
