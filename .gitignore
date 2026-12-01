@@ -37,7 +37,7 @@ wandb/
 tensorboard/
 
 *.log
-logs/
+# logs/
 
 *.tmp
 *.temp
