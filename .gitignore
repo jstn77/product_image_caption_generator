@@ -24,12 +24,12 @@ notebooks/01_Dataset_Preparation.ipynb
 # *.pkl
 # *.pickle
 
-# checkpoints/
-# *.pth
-# *.pt
-# *.ckpt
-# *.onnx
-# *.safetensors
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.safetensors
 
 # outputs/
 runs/
