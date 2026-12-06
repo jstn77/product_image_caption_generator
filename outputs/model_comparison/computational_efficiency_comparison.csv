@@ -1,0 +1,4 @@
+Model,Total Parameters,Trainable Parameters,Frozen Parameters,Trainable Percentage (%),Checkpoint Size (MB),Training Device,Total Epochs,Total Training Time (s),Average Epoch Time (s),Training Throughput (samples/s),GPU Peak Memory (GB),Inference Device,Measured Images,Average Inference Time (s/image),Average Inference Time (ms/image),Inference Throughput (images/s),Warmup Images,Preprocessing Included
+ResNet50-LSTM,32803243.0,9295211.0,23508032.0,28.336256265882003,125.43806171417236,CUDA,9.0,414.92,46.1,121.28,,CPU,9.0,0.1197133111094849,119.71331110948488,8.3532899619278,1.0,False
+BLIP Frozen Vision Encoder,223971644.0,137881148.0,86090496.0,61.561877002608426,855.1537780761719,,,,,,3.82,CUDA,10.0,0.7495062000118196,749.5062000118196,1.3342117783471708,,
+BLIP Full Fine-Tuning,223971644.0,223971644.0,0.0,100.0,2563.39,CUDA,8.0,7482.713109970093,930.9854799509048,6.007789639302418,5.114217281341553,,,,,,,
